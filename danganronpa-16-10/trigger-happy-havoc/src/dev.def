@@ -1,0 +1,6 @@
+LIBRARY d3dx9_43
+EXPORTS
+D3DXCompileShader=my_D3DXCompileShader@40
+dr1610_setup
+dr1610_group
+dr1610_text
