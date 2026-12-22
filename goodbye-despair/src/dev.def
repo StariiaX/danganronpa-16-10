@@ -1,0 +1,6 @@
+LIBRARY d3dx9_43
+EXPORTS
+D3DXCompileShader=my_D3DXCompileShader@40
+dr2610_setup
+dr2610_group
+dr2610_text
