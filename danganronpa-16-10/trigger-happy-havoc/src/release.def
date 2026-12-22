@@ -1,3 +1,0 @@
-LIBRARY d3dx9_43
-EXPORTS
-D3DXCompileShader=my_D3DXCompileShader@40
