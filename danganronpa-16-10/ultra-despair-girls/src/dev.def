@@ -1,0 +1,4 @@
+LIBRARY dinput8
+EXPORTS
+DirectInput8Create=my_DirectInput8Create
+udg_setup
